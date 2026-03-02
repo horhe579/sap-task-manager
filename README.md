@@ -38,3 +38,5 @@ Implement a simple notification system that simulates sending a notification to 
 - In `main` - using your Repository create one User and a Task for this user. Then add a notification with appropriate message to the queue.
 - Implement a separate "worker" (thread) that periodically checks the queue and "sends" notifications.
 - For the actual "sending" of notifications, simply print to console using `System.out.println()`.
+
+sdjlkadlkjadlkjaldkj
